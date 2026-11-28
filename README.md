@@ -1,4 +1,4 @@
-<# Hi there, I'm Mysha Samiha Ava! 👋
+# Hi there, I'm Mysha Samiha Ava! 👋
 
 🎓 B.Sc. in Electrical & Electronic Engineering @ AUST  
 ⚡ Year 2 | Semester 2  
