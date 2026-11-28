@@ -1,7 +1,7 @@
 <# Hi there, I'm Mysha Samiha Ava! 👋
 
 🎓 B.Sc. in Electrical & Electronic Engineering @ AUST  
-⚡ Year 2 | Semester 1  
+⚡ Year 2 | Semester 2  
 🌍 Dhaka, Bangladesh  
 
 ---
@@ -24,8 +24,7 @@ with a strong interest in AI, Machine Learning, and Cybersecurity.
 ### 🚀 Projects
 | Project | Description | Language |
 |--------|-------------|----------|
-| [Café Management System](https://github.com/avasamiha14/cafe-management-system) | Console-based café ordering system with OOP | C++ |
-
+| [Healthy Café Management System](https://github.com/avasamiha14/Healthy-cafe-management-system) | Console café ordering system using OOP: inheritance, polymorphism, file handling, input validation | C++ |
 ---
 
 ### 📊 GitHub Stats
