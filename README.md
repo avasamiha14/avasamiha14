@@ -25,6 +25,8 @@ with a strong interest in AI, Machine Learning, and Cybersecurity.
 | Project | Description | Language |
 |--------|-------------|----------|
 | [Healthy Café Management System](https://github.com/avasamiha14/Healthy-cafe-management-system) | Console café ordering system using OOP: inheritance, polymorphism, file handling, input validation | C++ |
+| [Verilog Digital Design](https://github.com/avasamiha14/verilog-digital-design) | Digital logic circuits: half adder, full adder and more | Verilog, Quartus |
+
 ---
 
 ### 📊 GitHub Stats
